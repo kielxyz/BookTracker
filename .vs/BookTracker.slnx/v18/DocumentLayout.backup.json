@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\PC\\source\\repos\\BookTracker\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\models\\wypozyczenie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\models\\wypozyczenie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\models\\ksiazka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\models\\ksiazka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\booktrackercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\booktrackercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\visibleinvertedconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\visibleinvertedconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\booktracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\booktracker.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\appshell.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|c:\\users\\pc\\source\\repos\\booktracker\\booktracker\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF0E9324-255E-5124-6E96-3683DBE3C173}|BookTracker\\BookTracker.csproj|solutionrelative:booktracker\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookTrackerContext.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\BookTrackerContext.cs",
+              "RelativeDocumentMoniker": "BookTracker\\BookTrackerContext.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\BookTrackerContext.cs*",
+              "RelativeToolTip": "BookTracker\\BookTrackerContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:53:11.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ksiazka.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\Models\\Ksiazka.cs",
+              "RelativeDocumentMoniker": "BookTracker\\Models\\Ksiazka.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\Models\\Ksiazka.cs",
+              "RelativeToolTip": "BookTracker\\Models\\Ksiazka.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:51:38.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\App.xaml",
+              "RelativeDocumentMoniker": "BookTracker\\App.xaml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\App.xaml",
+              "RelativeToolTip": "BookTracker\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T16:56:30.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\MainPage.xaml",
+              "RelativeDocumentMoniker": "BookTracker\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\MainPage.xaml",
+              "RelativeToolTip": "BookTracker\\MainPage.xaml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACwAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T16:54:16.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\AppShell.xaml",
+              "RelativeDocumentMoniker": "BookTracker\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\AppShell.xaml",
+              "RelativeToolTip": "BookTracker\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-25T18:50:16.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "BookTracker\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\MainPage.xaml.cs",
+              "RelativeToolTip": "BookTracker\\MainPage.xaml.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAswM8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T17:27:35.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Wypozyczenie.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\Models\\Wypozyczenie.cs",
+              "RelativeDocumentMoniker": "BookTracker\\Models\\Wypozyczenie.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\Models\\Wypozyczenie.cs",
+              "RelativeToolTip": "BookTracker\\Models\\Wypozyczenie.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:52:17.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VisibleInvertedConverter.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\VisibleInvertedConverter.cs",
+              "RelativeDocumentMoniker": "BookTracker\\VisibleInvertedConverter.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\VisibleInvertedConverter.cs",
+              "RelativeToolTip": "BookTracker\\VisibleInvertedConverter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:56:01.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookTracker.csproj",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\BookTracker.csproj",
+              "RelativeDocumentMoniker": "BookTracker\\BookTracker.csproj",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\BookTracker.csproj",
+              "RelativeToolTip": "BookTracker\\BookTracker.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-25T17:18:39.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppShell.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\AppShell.xaml.cs",
+              "RelativeDocumentMoniker": "BookTracker\\AppShell.xaml.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\AppShell.xaml.cs",
+              "RelativeToolTip": "BookTracker\\AppShell.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:48:36.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "BookTracker\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\PC\\source\\repos\\BookTracker\\BookTracker\\MauiProgram.cs",
+              "RelativeToolTip": "BookTracker\\MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T16:48:31.101Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

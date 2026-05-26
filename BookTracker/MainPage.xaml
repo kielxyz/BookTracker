@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BookTracker.MainPage"
+             Title="BookTracker - Wypożyczalnia Książek"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20" BackgroundColor="White">
+
+            <Label Text="Statystyki systemu" FontSize="20" FontAttributes="Bold" />
+            <Grid ColumnDefinitions="*,*,*,*,*" ColumnSpacing="10" BackgroundColor="#F0F0F0" Padding="10">
+                <VerticalStackLayout Grid.Column="0" HorizontalOptions="Center">
+                    <Label x:Name="LblWszystkie" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center" Text="0" TextColor="Black"/>
+                    <Label Text="Wszystkich książek" FontSize="12" HorizontalOptions="Center" TextColor="Black"/>
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="1" HorizontalOptions="Center">
+                    <Label x:Name="LblWypozyczone" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center" Text="0" TextColor="Black"/>
+                    <Label Text="Wypożyczonych" FontSize="12" HorizontalOptions="Center" TextColor="Black"/>
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="2" HorizontalOptions="Center">
+                    <Label x:Name="LblDostepne" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center" Text="0" TextColor="Black"/>
+                    <Label Text="Dostępnych" FontSize="12" HorizontalOptions="Center" TextColor="Black"/>
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="3" HorizontalOptions="Center">
+                    <Label x:Name="LblLacznie" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center" Text="0" TextColor="Black"/>
+                    <Label Text="Łącznie wypożyczeń" FontSize="12" HorizontalOptions="Center" TextColor="Black"/>
+                </VerticalStackLayout>
+                <VerticalStackLayout Grid.Column="4" HorizontalOptions="Center">
+                    <Label x:Name="LblPrzeterminowane" FontSize="24" FontAttributes="Bold" HorizontalOptions="Center" Text="0" TextColor="Red"/>
+                    <Label Text="Przeterminowane" FontSize="12" HorizontalOptions="Center" TextColor="Red"/>
+                </VerticalStackLayout>
+            </Grid>
+
+            <BoxView HeightRequest="1" Color="Gray" />
+
+            <Grid ColumnDefinitions="*,*" ColumnSpacing="20">
+
+                <VerticalStackLayout Grid.Column="0" Spacing="15">
+                    <Label Text="Lista Książek" FontSize="18" FontAttributes="Bold" TextColor="Black"/>
+
+                    <CollectionView x:Name="BooksCollectionView" HeightRequest="350">
+                        <CollectionView.ItemTemplate>
+                            <DataTemplate>
+                                <Frame BorderColor="Black" Margin="0,5" Padding="10" BackgroundColor="White">
+                                    <Grid ColumnDefinitions="*, Auto">
+                                        <VerticalStackLayout Grid.Column="0">
+                                            <Label Text="{Binding Tytul}" FontAttributes="Bold" FontSize="16" TextColor="Black"/>
+                                            <Label Text="{Binding Autor}" TextColor="Black"/>
+                                            <Label Text="{Binding RokWydania, StringFormat='Rok: {0}'}" FontSize="12" TextColor="DimGray"/>
+                                        </VerticalStackLayout>
+
+                                        <HorizontalStackLayout Grid.Column="1" VerticalOptions="Center" Spacing="10">
+                                            <Label Text="Dostępna" TextColor="Green" FontAttributes="Bold" VerticalOptions="Center" IsVisible="{Binding CzyDostepna}"/>
+                                            <Label Text="Wypożyczona" TextColor="Red" FontAttributes="Bold" VerticalOptions="Center" IsVisible="{Binding CzyDostepna, Converter={StaticResource VisibleInverted}, FallbackValue=False}"/>
+
+                                            <Button Text="Zwróć" CommandParameter="{Binding Id}" Clicked="OnReturnBookClicked" IsVisible="{Binding CzyDostepna, Converter={StaticResource VisibleInverted}, FallbackValue=False}" Visual="Default" TextColor="Black" BackgroundColor="LightGray"/>
+                                        </HorizontalStackLayout>
+                                    </Grid>
+                                </Frame>
+                            </DataTemplate>
+                        </CollectionView.ItemTemplate>
+                    </CollectionView>
+
+                    <Frame BorderColor="Gray" Padding="10" Margin="0,10,0,0" BackgroundColor="White">
+                        <VerticalStackLayout Spacing="5">
+                            <Label Text="Dodaj nową książkę do katalogu" FontAttributes="Bold" TextColor="Black"/>
+                            <Entry x:Name="EntTytul" Placeholder="Tytuł książki" TextColor="Black" BackgroundColor="LightGrey"/>
+                            <Entry x:Name="EntAutor" Placeholder="Autor" TextColor="Black" BackgroundColor="LightGrey"/>
+                            <Entry x:Name="EntRok" Placeholder="Rok wydania" Keyboard="Numeric" TextColor="Black" BackgroundColor="LightGrey"/>
+                            <Entry x:Name="EntISBN" Placeholder="ISBN (opcjonalnie)" TextColor="Black" BackgroundColor="LightGrey"/>
+                            <Button Text="Dodaj książkę" Clicked="OnAddBookClicked" Margin="0,5,0,0" TextColor="Black" BackgroundColor="DimGrey"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </VerticalStackLayout>
+
+                <!-- SEKCJA "Wypożycz książkę" – zmiany tylko tutaj -->
+                <VerticalStackLayout Grid.Column="1" Spacing="15">
+                    <Label Text="Wypożycz książkę" FontSize="18" FontAttributes="Bold" TextColor="Black" />
+
+                    <Frame BorderColor="Black" Padding="15" BackgroundColor="White">
+                        <VerticalStackLayout Spacing="10">
+                            <Label Text="Wybierz książkę do wypożyczenia:" TextColor="Black" />
+                            <Picker x:Name="PckKsiazki" Title="-- Wybierz książkę --" ItemDisplayBinding="{Binding Tytul}" TextColor="Black" BackgroundColor="LightGrey" />
+
+                            <Label Text="Dane czytelnika:" TextColor="Black" />
+                            <Entry x:Name="EntImie" Placeholder="Imię" TextColor="Black" BackgroundColor="LightGrey"/>
+                            <Entry x:Name="EntNazwisko" Placeholder="Nazwisko" TextColor="Black" BackgroundColor="LightGrey"/>
+
+                            <Label Text="Data wypożyczenia:" TextColor="Black" />
+                            <DatePicker x:Name="DpDataWypozyczenia" MinimumDate="2020-01-01" TextColor="Black" BackgroundColor="LightGrey"/>
+
+                            <Label Text="Planowany zwrot:" TextColor="Black" />
+                            <DatePicker x:Name="DpPlanowanyZwrot" MinimumDate="2020-01-01" TextColor="Black" BackgroundColor="LightGrey"/>
+
+                            <Button Text="Zapisz do bazy" Clicked="OnRentBookClicked" Margin="0,10,0,0" BackgroundColor="DimGrey" TextColor="White"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </VerticalStackLayout>
+
+            </Grid>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
